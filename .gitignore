@@ -1,0 +1,5 @@
+venv/
+.env
+movies.pkl
+movies_metadata.csv
+data
